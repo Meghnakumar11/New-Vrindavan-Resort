@@ -17,8 +17,6 @@ export const NAV_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Stay', href: '/stay' },
   { label: 'Dining', href: '/dining' },
-  { label: 'Weddings & Events', href: '/weddings' },
-  { label: 'Experiences', href: '/experiences' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Contact', href: '/contact' },
 ] as const
