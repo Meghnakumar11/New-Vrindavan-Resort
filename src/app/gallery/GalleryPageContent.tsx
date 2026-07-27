@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { gsap } from 'gsap'
 import { IMAGES } from '@/lib/images'
-import { RESORT_INFO } from '@/lib/constants'
 import { fadeUp, scaleOnScroll } from '@/lib/animations'
 
 const CATEGORIES = ['All', 'Resort', 'Rooms', 'Dining', 'Nature', 'Events'] as const
@@ -123,14 +122,6 @@ export function GalleryPageContent() {
                 </div>
               </button>
             ))}
-          </div>
-
-          {/* 3D Tour link */}
-          <div className="text-center mt-16">
-            <p className="text-stone text-sm mb-4">Want to explore the resort interactively?</p>
-            <a href={RESORT_INFO.virtualTour} target="_blank" rel="noopener noreferrer" className="btn-primary">
-              <span>Launch 3D Virtual Tour</span>
-            </a>
           </div>
         </div>
       </section>
